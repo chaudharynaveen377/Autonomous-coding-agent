@@ -1,0 +1,10 @@
+Write a function isPrime(n) that returns true if n is a prime number.
+
+Requirements:
+- Return false for numbers less than 2
+- Return true for 2 (the only even prime)
+- Return false for all other even numbers
+- Use an efficient algorithm (no need to check past sqrt(n))
+- Handle large numbers correctly (e.g. 999983 is prime)
+
+Export the function as: module.exports = { isPrime }

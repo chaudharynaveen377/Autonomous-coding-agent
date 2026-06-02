@@ -1,0 +1,11 @@
+Implement a Stack class in JavaScript with the following:
+
+- push(val): adds value to top of stack
+- pop(): removes and returns top value, throws Error('Stack is empty') if empty
+- peek(): returns top value without removing, throws Error('Stack is empty') if empty
+- isEmpty(): returns true if stack has no elements
+- size: getter property returning number of elements
+- clear(): empties the stack
+- toArray(): returns elements as array, bottom to top
+
+Export as: module.exports = { Stack }

@@ -1,0 +1,21 @@
+{
+  "name": "autonomous-coding-agent",
+  "version": "1.0.0",
+  "description": "AI agent that writes code, runs tests, and iterates until all tests pass — powered by Groq (free)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js --spec \"Write a isPrime(n) function that handles edge cases\" --lang javascript"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["ai", "agent", "coding", "groq", "llm", "autonomous"],
+  "license": "MIT"
+}
